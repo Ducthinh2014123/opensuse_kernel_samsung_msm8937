@@ -1,6 +1,6 @@
-# Ubuntu 24.04 Kernel & DTS — Samsung Galaxy Tab A 8.0 (2017) LTE (`SM-T385` / `gta2slte`)
+# openSUSE Tumbleweed Kernel & DTS — Samsung Galaxy Tab A 8.0 (2017) LTE (`SM-T385` / `gta2slte`)
 
-Mainline Linux **`7.1.3-msm89x7+`** kernel config, patches, and device tree used to run **Ubuntu 24.04 (Noble) ARM64 Desktop** (XFCE + `freedreno` Adreno 306 GPU) on a **Samsung Galaxy Tab A 8.0 (2017) LTE (`SM-T385` / `gta2slte`, Qualcomm MSM8917)**, dual-booted with **LineageOS 24.0** (4.19 + KernelSU).
+Mainline Linux **`7.1.3-msm89x7+`** kernel config, patches, and device tree used to run **openSUSE Tumbleweed ARM64** (XFCE + `freedreno` Adreno 306 GPU) on a **Samsung Galaxy Tab A 8.0 (2017) LTE (`SM-T385` / `gta2slte`, Qualcomm MSM8917)**, dual-booted with **LineageOS 24.0** (4.19 + KernelSU).
 
 Based on:
 - [`msm89x7-mainline/linux`](https://github.com/msm89x7-mainline/linux) (`v7.1.3-r1`)
